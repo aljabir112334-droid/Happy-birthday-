@@ -1,0 +1,6 @@
+{
+  "name": "শুভ জন্মদিন Subu",
+  "description": "সুপ্রিম প্রেমিয়াম জন্মদিনের সারপ্রাইজ ওয়েবসাইট",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
